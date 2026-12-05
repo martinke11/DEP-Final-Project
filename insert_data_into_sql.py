@@ -2,12 +2,12 @@ from sqlalchemy import create_engine
 from sqlalchemy import text
 import pandas as pd 
 import os
-os.chdir('/Users/katherinemartin/Desktop/Autumn 2023/Data Engineering /Final Project')
+os.chdir('/Users/kieranmartin/Desktop/Autumn 2023/Data Engineering /Final Project')
 
 
 #Code to import csv to met database
 # MySQL connection string
-# Replace 'your_username', 'your_password', 'your_host', 'your_database' with your MySQL credentials
+# Replace 'your_username', 'your_password', 'your_host', 'your_database' with MySQL credentials
 connection_string = "mysql+pymysql://root:rootroot@127.0.0.1:3306/met"
 
 #Change CSV file path according to working directory
